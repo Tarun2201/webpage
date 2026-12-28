@@ -15,8 +15,12 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
   </head>
   <body>
+    <div class="frame">
     <div class="page">
       <header class="site-header">
         <div class="brand">
@@ -27,6 +31,7 @@
           <a href="#about">About</a>
           <a href="#research">Research</a>
           <a href="#projects">Projects</a>
+          <a href="#publications">Publications</a>
           <a href="#contact">Contact</a>
         </nav>
         <div class="header-actions">
@@ -67,11 +72,16 @@
           </div>
           <div class="hero-aside">
             <div class="card portrait-card">
-              <img
-                src="github_tarun.jpeg"
-                alt="Portrait of Tarun Kumar Garg"
-                class="portrait"
-              />
+              <picture>
+                <source srcset="assets/portrait.webp" type="image/webp" />
+                <img
+                  src="assets/portrait.jpg"
+                  width="480"
+                  height="600"
+                  alt="Portrait of Tarun Kumar Garg"
+                  class="portrait"
+                />
+              </picture>
               <span class="portrait-caption">PhD student, IISc Bangalore</span>
             </div>
             <div class="card stats-card">
@@ -203,22 +213,53 @@
           </div>
         </section>
 
-        <section class="section publications" id="publications" data-reveal hidden>
+        <section class="section publications" id="publications" data-reveal>
           <div class="section-header">
             <h2>Publications</h2>
-            <p class="section-subtitle">Selected papers under review.</p>
+            <p class="section-subtitle">
+              * denotes equal contribution. Also on
+              <a
+                href="https://scholar.google.com/citations?user=FiP2ry4AAAAJ&amp;hl=en"
+                target="_blank"
+                rel="noopener"
+                >Google Scholar</a
+              >.
+            </p>
           </div>
           <ol class="pub-list">
             <li>
-              Client-Adaptive Modality-Agnostic Federated Learning for Multiclass Weakly
-              Supervised Segmentation. T. K. Garg, K. R. Bagri, V. Sundaresan. MICCAI 2026,
-              under review (submitted May 2026).
+              <span class="pub-title">
+                FedProIn: Mitigating Client Drift for Learnable Prototypes in Federated
+                Medical Imaging.
+              </span>
+              H. Kumar*, <strong>T. K. Garg</strong>*, V. Sundaresan.
+              <span class="pub-venue">MICCAI 2026</span> (accepted).
+              <a href="https://arxiv.org/abs/2607.04158" target="_blank" rel="noopener"
+                >arXiv:2607.04158</a
+              >
             </li>
             <li>
-              FedASAP: Activation Statistics-Driven Structured Adaptive Pruning for Efficient
-              Personalized Federated Learning for Lesion Segmentation on Brain MRI. K. R.
-              Bagri, T. K. Garg, V. Sundaresan. Neural Networks, under review (submitted
-              December 2025). Equal contribution.
+              <span class="pub-title">
+                MOSAIC: Modality-agnostic Spectral Alignment for Federated Image-level Weakly
+                Supervised Tumor Segmentation under Client-specific Missing Modalities.
+              </span>
+              <strong>T. K. Garg</strong>, V. Sundaresan.
+              <span class="pub-venue">arXiv preprint</span>, 2026.
+              <a href="https://arxiv.org/abs/2608.19788" target="_blank" rel="noopener"
+                >arXiv:2608.19788</a
+              >
+            </li>
+            <li>
+              <span class="pub-title">
+                FedASAP: Activation Statistics-driven Structured Adaptive Pruning for
+                Efficient Personalized Federated Learning for Lesion Segmentation on Brain
+                MRI.
+              </span>
+              K. R. Bagri*, <strong>T. K. Garg</strong>*, V. Sundaresan.
+              <span class="pub-venue">arXiv preprint</span>, 2026.
+              <a href="https://arxiv.org/abs/2609.19042" target="_blank" rel="noopener"
+                >arXiv:2609.19042</a
+              >
             </li>
           </ol>
         </section>
@@ -276,6 +317,15 @@
               <a href="mailto:tarun2201garg@gmail.com">tarun2201garg@gmail.com</a>
             </div>
             <div>
+              <p class="contact-label">Google Scholar</p>
+              <a
+                href="https://scholar.google.com/citations?user=FiP2ry4AAAAJ&amp;hl=en"
+                target="_blank"
+                rel="noopener"
+                >Tarun Kumar Garg</a
+              >
+            </div>
+            <div>
               <p class="contact-label">Location</p>
               <span>Bangalore, India</span>
             </div>
@@ -284,8 +334,9 @@
       </main>
 
       <footer class="footer">
-        <span>Last updated May 7, 2026.</span>
+        <span>Last updated October 9, 2026.</span>
       </footer>
+    </div>
     </div>
     <script src="script.js"></script>
   </body>
